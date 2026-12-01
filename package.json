@@ -1,0 +1,14 @@
+{
+  "name": "deutsch-welt",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Deutsch Welt – 3D açık dünya Almanca A1 oyunu, gerçek zamanlı online sınıf odası",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node server/test/protocol.mjs",
+    "build": "python3 tools/build.py"
+  },
+  "dependencies": { "ws": "^8.18.0" }
+}
